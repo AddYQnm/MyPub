@@ -7,7 +7,7 @@ const experienceItems = [
   {
     eyebrow: "COCKTAILS",
     title: "L'art de se retrouver.",
-    image: "/images/mypub/cocktails.jpg",
+    image: "/images/mypub/cocktail.jpg",
     alt: "Cocktails servis au bar MY PUB",
   },
   {

@@ -1,10 +1,10 @@
 
 export const navigationLinks = [
   { label: "Accueil", href: "/" },
-  { label: "La carte", href: "#carte" },
+  { label: "La carte", href: "/carte" },
   { label: "Le Billard", href: "/evenements" },
-  { label: "À propos", href: "#apropos" },
-  { label: "Contact", href: "#contact" },
+  { label: "À propos", href: "/a-propos" },
+  { label: "Réservation", href: "/reservations" },
 ];
 
 export const siteConfig = {

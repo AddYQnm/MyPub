@@ -9,7 +9,7 @@ const worlds = [
     title: "Le Bar",
     description:
       "Un verre, des retrouvailles et le plaisir de prolonger la soirée.",
-    image: "/images/mypub/visit-interior.jpg",
+    image: "/images/mypub/168.jpg",
     href: "#carte-bar",
     label: "DÉCOUVRIR LE BAR",
   },
