@@ -1,4 +1,29 @@
 import Link from "next/link";
+import GroupReservationForm from "./GroupReservationForm";
+
+export const metadata = {
+  title: "Groupes & événements · MY PUB",
+  description:
+    "Anniversaire, événement d'entreprise ou soirée de groupe à Rouen : partagez-nous votre projet, l'équipe MY PUB revient vers vous.",
+};
+
+const EVENTS = [
+  {
+    n: "01",
+    title: "Anniversaire",
+    text: "Réunissez vos proches et profitez d'un cadre pensé pour partager un vrai moment.",
+  },
+  {
+    n: "02",
+    title: "Entreprise",
+    text: "Afterwork, soirée d'équipe ou événement professionnel : construisez votre soirée avec MY PUB.",
+  },
+  {
+    n: "03",
+    title: "Autre événement",
+    text: "Vous avez une autre idée ? Décrivez-nous votre projet et nous étudierons votre demande.",
+  },
+];
 
 export default function GroupReservationPage() {
   return (
@@ -6,6 +31,7 @@ export default function GroupReservationPage() {
       {/* HERO */}
       <section className="relative overflow-hidden bg-[#741633] px-5 pb-16 pt-32 sm:px-8 lg:px-12 lg:pb-20">
         <div
+          aria-hidden
           className="pointer-events-none absolute inset-0 opacity-[0.06]"
           style={{
             backgroundImage:
@@ -17,9 +43,9 @@ export default function GroupReservationPage() {
           <Link
             href="/reservations"
             className="
-              group mb-14 inline-flex items-center gap-3
-              text-[8px] font-medium uppercase
-              tracking-[0.22em] text-[#f0e8da]/60
+              group mb-12 inline-flex items-center gap-3
+              text-[11px] font-medium uppercase
+              tracking-[0.2em] text-[#f0e8da]/70
               transition-colors duration-300
               hover:text-[#f0e8da]
             "
@@ -30,20 +56,20 @@ export default function GroupReservationPage() {
             Retour aux réservations
           </Link>
 
-          <p className="text-[9px] font-medium uppercase tracking-[0.28em] text-[#c9a56b]">
-            MY PUB · GROUPES & ÉVÉNEMENTS
+          <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-[#c9a56b]">
+            MY PUB · GROUPES &amp; ÉVÉNEMENTS
           </p>
 
-          <h1 className="mt-6 max-w-5xl font-['Bodoni_Moda'] text-[clamp(3.5rem,9vw,7.5rem)] font-medium leading-[0.82] tracking-[-0.055em]">
+          <h1 className="mt-6 max-w-5xl font-['Bodoni_Moda'] text-[clamp(3rem,9vw,7.5rem)] font-medium leading-[0.85] tracking-[-0.05em]">
             Votre événement.
             <br />
             Notre terrain.
           </h1>
 
           <div className="mt-10 flex max-w-2xl items-start gap-5">
-            <span className="mt-2 h-px w-12 shrink-0 bg-[#c17a3d]" />
+            <span className="mt-3 h-px w-12 shrink-0 bg-[#c17a3d]" />
 
-            <p className="text-sm leading-7 text-[#f0e8da]/70">
+            <p className="text-sm leading-7 text-[#f0e8da]/75 sm:text-base">
               Anniversaire, événement d&apos;entreprise ou soirée de groupe :
               partagez-nous votre projet et notre équipe reviendra vers vous.
             </p>
@@ -55,50 +81,21 @@ export default function GroupReservationPage() {
       <section className="border-b border-[#f0e8da]/10 px-5 py-16 sm:px-8 lg:px-12 lg:py-20">
         <div className="mx-auto max-w-[1200px]">
           <div className="grid gap-px bg-[#f0e8da]/10 md:grid-cols-3">
-            <div className="bg-[#0b0a09] p-8 sm:p-10">
-              <span className="font-['Bodoni_Moda'] text-4xl text-[#c17a3d]">
-                01
-              </span>
+            {EVENTS.map((e) => (
+              <div key={e.n} className="bg-[#0b0a09] p-8 sm:p-10">
+                <span className="font-['Bodoni_Moda'] text-4xl text-[#c17a3d]">
+                  {e.n}
+                </span>
 
-              <h2 className="mt-12 font-['Bodoni_Moda'] text-3xl">
-                Anniversaire
-              </h2>
+                <h2 className="mt-10 font-['Bodoni_Moda'] text-3xl md:mt-12">
+                  {e.title}
+                </h2>
 
-              <p className="mt-5 text-sm leading-7 text-[#f0e8da]/45">
-                Réunissez vos proches et profitez d&apos;un cadre pensé pour
-                partager un vrai moment.
-              </p>
-            </div>
-
-            <div className="bg-[#0b0a09] p-8 sm:p-10">
-              <span className="font-['Bodoni_Moda'] text-4xl text-[#c17a3d]">
-                02
-              </span>
-
-              <h2 className="mt-12 font-['Bodoni_Moda'] text-3xl">
-                Entreprise
-              </h2>
-
-              <p className="mt-5 text-sm leading-7 text-[#f0e8da]/45">
-                Afterwork, soirée d&apos;équipe ou événement professionnel :
-                construisez votre soirée avec MY PUB.
-              </p>
-            </div>
-
-            <div className="bg-[#0b0a09] p-8 sm:p-10">
-              <span className="font-['Bodoni_Moda'] text-4xl text-[#c17a3d]">
-                03
-              </span>
-
-              <h2 className="mt-12 font-['Bodoni_Moda'] text-3xl">
-                Autre événement
-              </h2>
-
-              <p className="mt-5 text-sm leading-7 text-[#f0e8da]/45">
-                Vous avez une autre idée ? Décrivez-nous votre projet et nous
-                étudierons votre demande.
-              </p>
-            </div>
+                <p className="mt-5 text-sm leading-7 text-[#f0e8da]/60">
+                  {e.text}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -106,10 +103,10 @@ export default function GroupReservationPage() {
       {/* FORMULAIRE */}
       <section className="px-5 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
         <div className="mx-auto max-w-[1200px]">
-          <div className="grid gap-16 lg:grid-cols-[0.7fr_1.3fr] lg:gap-24">
+          <div className="grid gap-14 lg:grid-cols-[0.7fr_1.3fr] lg:gap-24">
             {/* INTRO */}
-            <div>
-              <p className="text-[9px] font-medium uppercase tracking-[0.25em] text-[#c17a3d]">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <p className="text-[11px] font-medium uppercase tracking-[0.25em] text-[#c17a3d]">
                 Parlons de votre projet
               </p>
 
@@ -117,19 +114,19 @@ export default function GroupReservationPage() {
                 Imaginez votre événement avec nous.
               </h2>
 
-              <p className="mt-7 max-w-sm text-sm leading-7 text-[#f0e8da]/45">
+              <p className="mt-7 max-w-sm text-sm leading-7 text-[#f0e8da]/60">
                 Plus nous en savons sur votre projet, plus nous pourrons vous
                 proposer une expérience adaptée.
               </p>
 
-              <div className="mt-12 border-t border-[#f0e8da]/10 pt-6">
-                <p className="text-[8px] uppercase tracking-[0.22em] text-[#f0e8da]/35">
+              <div className="mt-10 border-t border-[#f0e8da]/10 pt-6 lg:mt-12">
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#f0e8da]/50">
                   Contact direct
                 </p>
 
                 <a
                   href="tel:0259229876"
-                  className="mt-3 block font-['Bodoni_Moda'] text-xl transition-colors hover:text-[#c17a3d]"
+                  className="mt-3 block font-['Bodoni_Moda'] text-2xl transition-colors hover:text-[#c17a3d]"
                 >
                   02 59 22 98 76
                 </a>
@@ -137,303 +134,7 @@ export default function GroupReservationPage() {
             </div>
 
             {/* FORM */}
-            <form className="border-t border-[#f0e8da]/15 pt-8">
-              {/* TYPE */}
-              <div>
-                <label
-                  htmlFor="eventType"
-                  className="text-[8px] font-medium uppercase tracking-[0.22em] text-[#f0e8da]/45"
-                >
-                  Type d&apos;événement *
-                </label>
-
-                <select
-                  id="eventType"
-                  name="eventType"
-                  required
-                  defaultValue=""
-                  className="
-                    mt-3 w-full appearance-none
-                    border-b border-[#f0e8da]/20
-                    bg-transparent px-0 py-4
-                    text-sm text-[#f0e8da]
-                    outline-none
-                    transition-colors duration-300
-                    focus:border-[#c17a3d]
-                  "
-                >
-                  <option value="" disabled className="bg-[#0b0a09]">
-                    Sélectionner
-                  </option>
-
-                  <option value="anniversaire" className="bg-[#0b0a09]">
-                    Anniversaire
-                  </option>
-
-                  <option value="entreprise" className="bg-[#0b0a09]">
-                    Entreprise
-                  </option>
-
-                  <option value="autre" className="bg-[#0b0a09]">
-                    Autre événement
-                  </option>
-                </select>
-              </div>
-
-              {/* DATE / HEURE */}
-              <div className="mt-10 grid gap-8 sm:grid-cols-2">
-                <div>
-                  <label
-                    htmlFor="date"
-                    className="text-[8px] font-medium uppercase tracking-[0.22em] text-[#f0e8da]/45"
-                  >
-                    Date souhaitée *
-                  </label>
-
-                  <input
-                    id="date"
-                    name="date"
-                    type="date"
-                    required
-                    className="
-                      mt-3 w-full border-b border-[#f0e8da]/20
-                      bg-transparent px-0 py-4
-                      text-sm text-[#f0e8da]
-                      outline-none
-                      transition-colors duration-300
-                      focus:border-[#c17a3d]
-                    "
-                  />
-                </div>
-
-                <div>
-                  <label
-                    htmlFor="time"
-                    className="text-[8px] font-medium uppercase tracking-[0.22em] text-[#f0e8da]/45"
-                  >
-                    Heure souhaitée *
-                  </label>
-
-                  <input
-                    id="time"
-                    name="time"
-                    type="time"
-                    required
-                    className="
-                      mt-3 w-full border-b border-[#f0e8da]/20
-                      bg-transparent px-0 py-4
-                      text-sm text-[#f0e8da]
-                      outline-none
-                      transition-colors duration-300
-                      focus:border-[#c17a3d]
-                    "
-                  />
-                </div>
-              </div>
-
-              {/* PERSONNES */}
-              <div className="mt-10">
-                <label
-                  htmlFor="guests"
-                  className="text-[8px] font-medium uppercase tracking-[0.22em] text-[#f0e8da]/45"
-                >
-                  Nombre de personnes *
-                </label>
-
-                <input
-                  id="guests"
-                  name="guests"
-                  type="number"
-                  min="1"
-                  required
-                  placeholder="Ex. 25"
-                  className="
-                    mt-3 w-full border-b border-[#f0e8da]/20
-                    bg-transparent px-0 py-4
-                    text-sm text-[#f0e8da]
-                    placeholder:text-[#f0e8da]/20
-                    outline-none
-                    transition-colors duration-300
-                    focus:border-[#c17a3d]
-                  "
-                />
-              </div>
-
-              {/* COORDONNÉES */}
-              <div className="mt-14 border-t border-[#f0e8da]/10 pt-8">
-                <p className="text-[8px] uppercase tracking-[0.22em] text-[#c17a3d]">
-                  Vos coordonnées
-                </p>
-
-                <div className="mt-8 grid gap-8 sm:grid-cols-2">
-                  <div>
-                    <label
-                      htmlFor="name"
-                      className="text-[8px] font-medium uppercase tracking-[0.22em] text-[#f0e8da]/45"
-                    >
-                      Nom et prénom *
-                    </label>
-
-                    <input
-                      id="name"
-                      name="name"
-                      type="text"
-                      autoComplete="name"
-                      required
-                      placeholder="Votre nom"
-                      className="
-                        mt-3 w-full border-b border-[#f0e8da]/20
-                        bg-transparent px-0 py-4
-                        text-sm text-[#f0e8da]
-                        placeholder:text-[#f0e8da]/20
-                        outline-none
-                        transition-colors duration-300
-                        focus:border-[#c17a3d]
-                      "
-                    />
-                  </div>
-
-                  <div>
-                    <label
-                      htmlFor="company"
-                      className="text-[8px] font-medium uppercase tracking-[0.22em] text-[#f0e8da]/45"
-                    >
-                      Entreprise
-                    </label>
-
-                    <input
-                      id="company"
-                      name="company"
-                      type="text"
-                      autoComplete="organization"
-                      placeholder="Nom de l'entreprise"
-                      className="
-                        mt-3 w-full border-b border-[#f0e8da]/20
-                        bg-transparent px-0 py-4
-                        text-sm text-[#f0e8da]
-                        placeholder:text-[#f0e8da]/20
-                        outline-none
-                        transition-colors duration-300
-                        focus:border-[#c17a3d]
-                      "
-                    />
-                  </div>
-                </div>
-
-                <div className="mt-8 grid gap-8 sm:grid-cols-2">
-                  <div>
-                    <label
-                      htmlFor="phone"
-                      className="text-[8px] font-medium uppercase tracking-[0.22em] text-[#f0e8da]/45"
-                    >
-                      Téléphone *
-                    </label>
-
-                    <input
-                      id="phone"
-                      name="phone"
-                      type="tel"
-                      autoComplete="tel"
-                      required
-                      placeholder="06 00 00 00 00"
-                      className="
-                        mt-3 w-full border-b border-[#f0e8da]/20
-                        bg-transparent px-0 py-4
-                        text-sm text-[#f0e8da]
-                        placeholder:text-[#f0e8da]/20
-                        outline-none
-                        transition-colors duration-300
-                        focus:border-[#c17a3d]
-                      "
-                    />
-                  </div>
-
-                  <div>
-                    <label
-                      htmlFor="email"
-                      className="text-[8px] font-medium uppercase tracking-[0.22em] text-[#f0e8da]/45"
-                    >
-                      E-mail *
-                    </label>
-
-                    <input
-                      id="email"
-                      name="email"
-                      type="email"
-                      autoComplete="email"
-                      required
-                      placeholder="vous@exemple.fr"
-                      className="
-                        mt-3 w-full border-b border-[#f0e8da]/20
-                        bg-transparent px-0 py-4
-                        text-sm text-[#f0e8da]
-                        placeholder:text-[#f0e8da]/20
-                        outline-none
-                        transition-colors duration-300
-                        focus:border-[#c17a3d]
-                      "
-                    />
-                  </div>
-                </div>
-              </div>
-
-              {/* MESSAGE */}
-              <div className="mt-14 border-t border-[#f0e8da]/10 pt-8">
-                <label
-                  htmlFor="message"
-                  className="text-[8px] font-medium uppercase tracking-[0.22em] text-[#f0e8da]/45"
-                >
-                  Parlez-nous de votre événement *
-                </label>
-
-                <textarea
-                  id="message"
-                  name="message"
-                  rows={7}
-                  required
-                  placeholder="Décrivez votre projet, vos envies, vos besoins particuliers..."
-                  className="
-                    mt-4 w-full resize-none
-                    border-b border-[#f0e8da]/20
-                    bg-transparent px-0 py-4
-                    text-sm leading-7 text-[#f0e8da]
-                    placeholder:text-[#f0e8da]/20
-                    outline-none
-                    transition-colors duration-300
-                    focus:border-[#c17a3d]
-                  "
-                />
-              </div>
-
-              {/* BOUTON */}
-              <div className="mt-12 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-                <p className="max-w-xs text-[8px] leading-5 text-[#f0e8da]/30">
-                  Votre demande sera envoyée à l&apos;équipe MY PUB. Nous
-                  reviendrons vers vous pour échanger sur votre événement.
-                </p>
-
-                <button
-                  type="submit"
-                  className="
-                    group inline-flex w-fit items-center gap-4
-                    border border-[#c17a3d]
-                    px-7 py-4
-                    text-[8px] font-medium uppercase
-                    tracking-[0.2em]
-                    text-[#f0e8da]
-                    transition-all duration-300
-                    hover:bg-[#c17a3d]
-                    hover:text-[#151411]
-                  "
-                >
-                  <span>Envoyer ma demande</span>
-
-                  <span className="text-sm text-[#c17a3d] transition-colors duration-300 group-hover:text-[#151411]">
-                    ↗
-                  </span>
-                </button>
-              </div>
-            </form>
+            <GroupReservationForm />
           </div>
         </div>
       </section>
@@ -441,7 +142,7 @@ export default function GroupReservationPage() {
       {/* BAS DE PAGE */}
       <section className="border-t border-[#f0e8da]/10 px-5 py-8 sm:px-8 lg:px-12">
         <div className="mx-auto flex max-w-[1500px] flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <span className="text-[8px] uppercase tracking-[0.25em] text-[#f0e8da]/30">
+          <span className="text-[11px] uppercase tracking-[0.25em] text-[#f0e8da]/50">
             MY PUB · ROUEN · FRANCE
           </span>
 
@@ -449,16 +150,16 @@ export default function GroupReservationPage() {
             href="/reservations/table"
             className="
               group inline-flex items-center gap-3
-              text-[8px] uppercase tracking-[0.22em]
-              text-[#f0e8da]/45
+              text-[11px] uppercase tracking-[0.2em]
+              text-[#f0e8da]/60
               transition-colors duration-300
               hover:text-[#c17a3d]
             "
           >
-            <span>Réserver une table</span>
             <span className="transition-transform duration-300 group-hover:-translate-x-1">
               ←
             </span>
+            <span>Réserver une table</span>
           </Link>
         </div>
       </section>

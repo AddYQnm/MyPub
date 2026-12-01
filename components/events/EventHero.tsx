@@ -73,7 +73,7 @@ export default function EventHero() {
       />
 
       {/* CADRE */}
-      <div className="pointer-events-none absolute inset-5 border border-[#f4e9dc]/15 sm:inset-7 md:inset-9" />
+      
 
       {/* TITRE CENTRAL */}
       <div className="absolute inset-0 z-10 flex items-center justify-center px-6">
