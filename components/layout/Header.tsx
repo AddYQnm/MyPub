@@ -8,7 +8,7 @@ import Navigation from "./Navigation";
 const NAV_LINKS = [
   { label: "Accueil", href: "/" },
   { label: "La carte", href: "/carte" },
-  { label: "Événements", href: "/evenements" },
+  { label: "Billard", href: "/billard" },
   { label: "Réserver", href: "/reservations" },
 ];
 

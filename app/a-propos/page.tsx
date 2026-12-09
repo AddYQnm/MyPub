@@ -3,17 +3,17 @@ import Link from "next/link";
 
 const experiences = [
   {
-    number: "01",
+
     title: "Se retrouver",
     text: "Un verre après le travail, une soirée entre amis ou simplement l'envie de profiter du moment. MY PUB est avant tout un lieu où l'on vient se retrouver.",
   },
   {
-    number: "02",
+
     title: "Partager",
     text: "Des cocktails, des spiritueux, des planches à partager et une atmosphère pensée pour rester autour de la table un peu plus longtemps.",
   },
   {
-    number: "03",
+
     title: "Faire durer la soirée",
     text: "Un match, une partie de billard, une soirée à thème ou simplement l'ambiance du lieu. Ici, la soirée ne se résume jamais à un simple verre.",
   },
@@ -21,22 +21,21 @@ const experiences = [
 
 const experiencesMyPub = [
   {
-    number: "01",
     title: "Cocktails",
     text: "Des classiques aux créations maison, une carte pensée pour les curieux comme pour les habitués.",
   },
   {
-    number: "02",
+
     title: "Rhums & whiskys",
     text: "Une sélection de plus de 40 références pour découvrir, déguster ou simplement trouver son verre.",
   },
   {
-    number: "03",
+
     title: "À partager",
     text: "Des planches chaudes et froides imaginées pour accompagner les verres et prolonger l'apéritif.",
   },
   {
-    number: "04",
+
     title: "Billard & sport",
     text: "Des moments de jeu, les grands rendez-vous sportifs et une ambiance qui évolue au fil de la soirée.",
   },
@@ -85,7 +84,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-[1400px] gap-16 lg:grid-cols-[0.7fr_1.3fr] lg:gap-24">
           <div>
             <span className="text-[10px] uppercase tracking-[0.3em] text-[#741633]">
-              01 — L&apos;HISTOIRE
+             L&apos;HISTOIRE
             </span>
 
             <p className="mt-8 font-['Bodoni_Moda'] text-4xl leading-none sm:text-5xl">
@@ -160,7 +159,7 @@ export default function AboutPage() {
           <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
             <div>
               <span className="text-[10px] uppercase tracking-[0.3em] text-[#c9a56b]">
-                02 — NOTRE MANIÈRE DE RECEVOIR
+                NOTRE MANIÈRE DE RECEVOIR
               </span>
 
               <h2 className="mt-8 font-['Bodoni_Moda'] text-5xl leading-[0.95] tracking-[-0.04em] sm:text-6xl">
@@ -200,7 +199,7 @@ export default function AboutPage() {
           <div className="flex flex-col justify-between gap-10 border-b border-[#151411]/15 pb-10 lg:flex-row lg:items-end">
             <div>
               <span className="text-[10px] uppercase tracking-[0.3em] text-[#741633]">
-                03 — L&apos;EXPÉRIENCE
+                L&apos;EXPÉRIENCE
               </span>
 
               <h2 className="mt-6 max-w-3xl font-['Bodoni_Moda'] text-5xl leading-[0.9] tracking-[-0.04em] sm:text-7xl">

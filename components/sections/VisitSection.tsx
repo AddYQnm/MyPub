@@ -10,9 +10,7 @@ export default function VisitSection() {
       <div className="visit-editorial-image" aria-hidden="true" />
 
       <div className="visit-editorial-panel">
-        <span className="visit-editorial-eyebrow">
-          L&apos;INVITATION MY PUB
-        </span>
+        
 
         <h2>
           Passez la

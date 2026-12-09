@@ -61,7 +61,7 @@ export default function CartePage() {
         <div className="relative z-10 flex min-h-[72vh] items-end px-6 pb-16 sm:px-10 lg:px-16 lg:pb-20">
           <div className="mx-auto w-full max-w-[1400px]">
             <span className="text-[10px] uppercase tracking-[0.35em] text-[#c9a56b]">
-              MY PUB · ROUEN
+              MY PUB
             </span>
 
             <h1 className="mt-6 max-w-5xl font-['Bodoni_Moda'] text-[clamp(4rem,10vw,10rem)] leading-[0.8] tracking-[-0.06em]">
@@ -302,9 +302,6 @@ export default function CartePage() {
       <section className="bg-[#741633] px-6 py-24 sm:px-10 lg:px-16 lg:py-32">
         <div className="mx-auto flex max-w-[1400px] flex-col justify-between gap-12 lg:flex-row lg:items-end">
           <div>
-            <span className="text-[10px] uppercase tracking-[0.3em] text-[#c9a56b]">
-              MY PUB · ROUEN
-            </span>
 
             <h2 className="mt-6 font-['Bodoni_Moda'] text-5xl leading-[0.9] tracking-[-0.04em] sm:text-7xl">
               Une table.

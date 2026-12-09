@@ -5,10 +5,9 @@ import { motion, useReducedMotion } from "motion/react";
 
 const navigationLinks = [
   { label: "Accueil", href: "#accueil" },
-  { label: "Le bar", href: "#carte-bar" },
-  { label: "Le restaurant", href: "#carte-restaurant" },
-  { label: "L'ambiance", href: "#ambiance" },
-  { label: "Contact", href: "https://mypub-rouen.com/contact" },
+  { label: "Notre carte", href: "/carte" },
+  { label: "Le billard", href: "/billard" },
+  { label: "Réserver", href: "/reservations" },
 ];
 
 const informationLinks = [
@@ -22,12 +21,8 @@ const informationLinks = [
   },
   {
     label: "Rouen Rive droite",
-    href: "https://mypub-rouen.com/rouen-rive-droite/",
   },
-  {
-    label: "Rouen Rive gauche",
-    href: "https://mypub-rouen.com/rouen-rive-gauche/",
-  },
+  
 ];
 
 const contactLinks = [
@@ -76,9 +71,7 @@ export default function Footer() {
                 MY PUB
               </span>
 
-              <span className="mt-2 text-[9px] uppercase tracking-[0.32em] text-white/45">
-                Rouen · France
-              </span>
+              
             </a>
 
             <p className="mt-7 max-w-xs text-sm leading-7 text-white/55">
@@ -169,7 +162,7 @@ export default function Footer() {
         <div className="flex flex-col gap-4 pt-7 text-[9px] uppercase tracking-[0.15em] text-white/35 sm:flex-row sm:items-center sm:justify-between">
           <span>© 2026 MY PUB</span>
 
-          <span>Rouen, France</span>
+          <span>Rouen, 76000</span>
 
           <a
             href="#accueil"

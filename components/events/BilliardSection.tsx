@@ -26,10 +26,7 @@ export default function BilliardSection() {
 
         {/* Légende photographique */}
         <div className="absolute bottom-7 left-7 flex items-center gap-3 sm:bottom-9 sm:left-9">
-          <span className="h-px w-8 bg-[#c17a3d]" />
-          <span className="text-[9px] uppercase tracking-[0.25em] text-[#f4e9dc]/90">
-            MY PUB · Rouen
-          </span>
+         
         </div>
       </motion.div>
 
@@ -57,7 +54,7 @@ export default function BilliardSection() {
 
         <div className="relative">
           <div className="mb-8 flex items-center gap-3">
-            <span className="h-px w-8 bg-[#c17a3d]" />
+          
             <p className="text-[9px] uppercase tracking-[0.3em] text-[#f4e9dc]/75 sm:text-[10px]">
               Une autre façon de se retrouver
             </p>
@@ -96,14 +93,8 @@ export default function BilliardSection() {
         </div>
 
         {/* Numéro éditorial */}
-        <div className="relative mt-14 flex items-center gap-4 border-t border-[#f4e9dc]/20 pt-5">
-          <span className="font-['Bodoni_Moda'] text-2xl text-[#e4b88e]">
-            01
-          </span>
-          <span className="text-[9px] uppercase tracking-[0.24em] text-[#f4e9dc]/55">
-            L'univers du billard
-          </span>
-        </div>
+       
+        
       </motion.div>
     </section>
   );

@@ -41,8 +41,7 @@ export default function AtmosphereSection() {
             whileInView={{ opacity: 1, letterSpacing: "0.25em" }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.15 }}
-          >
-            L&apos;EXPÉRIENCE MY PUB
+          >UN LIEU EXCEPTIONNEL
           </motion.span>
 
           <h2>
@@ -128,18 +127,8 @@ export default function AtmosphereSection() {
             />
 
             {/* Numéro */}
-            <motion.span
-              className="atmosphere-index"
-              initial={reduceMotion ? false : { opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{
-                duration: 0.6,
-                delay: reduceMotion ? 0 : 0.35 + index * 0.18,
-              }}
-            >
-              0{index + 1}
-            </motion.span>
+           
+       
           </motion.figure>
         ))}
       </div>

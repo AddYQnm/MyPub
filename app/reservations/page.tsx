@@ -1,15 +1,14 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Réservations · MY PUB",
+  title: "Réservations",
   description:
     "Réservez une table ou organisez votre événement chez MY PUB, place du Vieux-Marché à Rouen.",
 };
 
 const reservationTypes = [
   {
-    number: "01",
-    eyebrow: "TABLE",
+    
     title: "Réserver une table",
     description:
       "Pour une soirée entre amis, un verre après le travail ou simplement profiter de MY PUB.",
@@ -17,8 +16,6 @@ const reservationTypes = [
     cta: "Réserver une table",
   },
   {
-    number: "02",
-    eyebrow: "GROUPES & ÉVÉNEMENTS",
     title: "Organiser un événement",
     description:
       "Anniversaire, événement d'entreprise ou soirée de groupe : construisons ensemble votre moment chez MY PUB.",
@@ -34,49 +31,62 @@ export default function ReservationsPage() {
   return (
     <main className="min-h-screen bg-[#0b0a09] text-[#f0e8da]">
       {/* HERO */}
-      <section className="relative flex min-h-[60vh] items-end overflow-hidden bg-[#741633] px-5 pb-14 pt-32 sm:min-h-[72vh] sm:px-8 lg:px-12 lg:pb-20">
-        {/* Texture */}
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 opacity-[0.07]"
-          style={{
-            backgroundImage:
-              "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E\")",
-          }}
-        />
 
-        {/* Ligne décorative */}
-        <div
-          aria-hidden
-          className="absolute left-5 top-24 h-px w-24 bg-[#c17a3d] sm:left-8 lg:left-12"
-        />
+<section className="relative isolate flex min-h-[65vh] items-end overflow-hidden bg-[#741633] px-5 pb-14 pt-36 text-[#f0e8da] sm:min-h-[72vh] sm:px-8 sm:pb-20 lg:px-12">
 
-        <div className="relative z-10 max-w-6xl">
-          <p className="mb-6 text-[11px] font-medium uppercase tracking-[0.28em] text-[#c9a56b]">
-            MY PUB · ROUEN
-          </p>
+  {/* Texture grain */}
+  <div
+    aria-hidden
+    className="pointer-events-none absolute inset-0 opacity-[0.08]"
+    style={{
+      backgroundImage:
+        "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E\")",
+    }}
+  />
 
-          <h1 className="max-w-5xl font-['Bodoni_Moda'] text-[clamp(3rem,10vw,8.5rem)] font-medium leading-[0.85] tracking-[-0.05em]">
-            Réservations
-          </h1>
+  {/* Lumière subtile */}
+  <div
+    aria-hidden
+    className="pointer-events-none absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full bg-[#c17a3d]/10 blur-[100px]"
+  />
 
-          <div className="mt-10 flex max-w-2xl items-start gap-5">
-            <span className="mt-3 h-px w-12 shrink-0 bg-[#c17a3d]" />
+  {/* Typographie décorative 
+  <div
+    aria-hidden
+    className="pointer-events-none absolute -right-8 top-1/2 -translate-y-1/2 select-none font-['Bodoni_Moda'] text-[clamp(12rem,30vw,29rem)] italic leading-none text-[#f0e8da]/[0.045]"
+  >
+    My Pub
+  </div>
+*/}
+  
+  {/* Contenu */}
+  <div className="relative z-10 w-full max-w-7xl">
 
-            <p className="max-w-xl text-sm leading-7 text-[#f0e8da]/80 sm:text-base">
-              Votre soirée commence ici. Réservez une table ou imaginez un
-              événement sur mesure chez MY PUB.
-            </p>
-          </div>
-        </div>
 
-        <div
-          aria-hidden
-          className="absolute bottom-8 right-5 hidden text-[11px] uppercase tracking-[0.25em] text-[#f0e8da]/50 sm:block lg:right-12"
-        >
-          01 — 02
-        </div>
-      </section>
+    <h1 className="max-w-5xl font-['Bodoni_Moda'] text-[clamp(4rem,10vw,9rem)] font-medium leading-[0.82] tracking-[-0.055em]">
+      Réservations
+      <span className="ml-2 text-[#c17a3d]">.</span>
+    </h1>
+
+    <div className="mt-10 flex max-w-2xl items-start gap-5 sm:mt-12">
+     
+      <p className="max-w-xl text-sm leading-7 text-[#f0e8da]/80 sm:text-base">
+        Votre soirée commence ici. Réservez une table ou imaginez un
+        événement sur mesure chez MY PUB.
+      </p>
+    </div>
+
+    {/* Signature basse */}
+    <div className="mt-16 flex items-center justify-between border-t border-[#f0e8da]/20 pt-5 sm:mt-20">
+      <span className="text-[9px] uppercase tracking-[0.25em] text-[#f0e8da]/50">
+        Bar · Restaurant · Événements
+      </span>
+
+    </div>
+
+  </div>
+</section>
+
 
       {/* CHOIX */}
       <section className="border-b border-[#f0e8da]/10 bg-[#0b0a09]">
@@ -215,33 +225,7 @@ export default function ReservationsPage() {
         </div>
       </section>
 
-      {/* FOOTER CTA */}
-      <section className="bg-[#0b0a09] px-5 py-14 sm:px-8 lg:px-12">
-        <div className="mx-auto flex max-w-[1500px] flex-col justify-between gap-6 border-t border-[#f0e8da]/10 pt-8 sm:flex-row sm:items-center">
-          <p className="text-[11px] uppercase tracking-[0.25em] text-[#f0e8da]/50">
-            MY PUB · ROUEN · FRANCE
-          </p>
-
-          <Link
-            href="/"
-            className="
-              group flex items-center gap-3
-              text-[11px] font-medium uppercase tracking-[0.2em]
-              text-[#f0e8da]
-              transition-colors duration-300
-              hover:text-[#c17a3d]
-            "
-          >
-            <span
-              aria-hidden
-              className="text-[#c17a3d] transition-transform duration-300 group-hover:-translate-x-1"
-            >
-              ←
-            </span>
-            <span>Retour à l&apos;accueil</span>
-          </Link>
-        </div>
-      </section>
+     
     </main>
   );
 }

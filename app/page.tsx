@@ -7,7 +7,7 @@ import ExperienceSection from "@/components/sections/ExperienceSection";
 import WorldsSection from "@/components/sections/WorldsSection";
 import AtmosphereSection from "@/components/sections/AtmosphereSection";
 import VisitSection from "@/components/sections/VisitSection";
-import Footer from "@/components/sections/Footer";
+
 
 export default function HomePage() {
   return (
@@ -24,7 +24,7 @@ export default function HomePage() {
         <VisitSection />
       </main>
 
-      <Footer />
+
     </>
   );
 }

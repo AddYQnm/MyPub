@@ -31,15 +31,7 @@ export default function ExperienceSection() {
         viewport={{ once: true, amount: 0.25 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
       >
-        <motion.span
-          className="experience-kicker"
-          initial={reduceMotion ? false : { opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-        >
-          L&apos;UNIVERS MY PUB
-        </motion.span>
+       
 
         <h2>
           <motion.span
@@ -108,15 +100,7 @@ export default function ExperienceSection() {
           </motion.span>
         </motion.a>
 
-        <motion.span
-          className="experience-signature"
-          initial={reduceMotion ? false : { opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.6 }}
-        >
-          MY PUB · ROUEN, FRANCE
-        </motion.span>
+        
       </motion.div>
 
       {/* Images */}

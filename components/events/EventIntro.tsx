@@ -75,15 +75,7 @@ export default function EventIntro() {
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-end lg:gap-16">
             {/* TITRE */}
             <div className="lg:col-span-7">
-              <motion.p
-                initial={reduceMotion ? false : { opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6 }}
-                className="mb-7 text-[9px] uppercase tracking-[0.32em] text-[#f4e9dc]/65"
-              >
-                L&apos;esprit du billard
-              </motion.p>
+              
 
               <div className="overflow-hidden">
                 <motion.h2
@@ -200,9 +192,7 @@ export default function EventIntro() {
 
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-60" />
 
-                <span className="absolute bottom-4 left-4 font-['Bodoni_Moda'] text-sm italic text-[#f4e9dc]/80">
-                  {item.caption}
-                </span>
+               
               </div>
             </motion.figure>
           ))}

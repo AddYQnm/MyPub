@@ -2,7 +2,7 @@
 export const navigationLinks = [
   { label: "Accueil", href: "/" },
   { label: "La carte", href: "/carte" },
-  { label: "Le Billard", href: "/evenements" },
+  { label: "Le Billard", href: "/billard" },
   { label: "À propos", href: "/a-propos" },
   { label: "Réservation", href: "/reservations" },
 ];
