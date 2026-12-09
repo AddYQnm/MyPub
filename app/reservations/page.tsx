@@ -8,7 +8,8 @@ export const metadata = {
 
 const reservationTypes = [
   {
-    
+    number: "",
+    eyebrow: "",
     title: "Réserver une table",
     description:
       "Pour une soirée entre amis, un verre après le travail ou simplement profiter de MY PUB.",
@@ -16,6 +17,8 @@ const reservationTypes = [
     cta: "Réserver une table",
   },
   {
+    number: "",
+    eyebrow: "",
     title: "Organiser un événement",
     description:
       "Anniversaire, événement d'entreprise ou soirée de groupe : construisons ensemble votre moment chez MY PUB.",
@@ -118,7 +121,7 @@ export default function ReservationsPage() {
                 </div>
 
                 <div className="mt-16">
-                  <div className="mb-7 h-px w-16 bg-[#c17a3d] transition-all duration-500 group-hover:w-28" />
+                  
 
                   <h2 className="max-w-xl font-['Bodoni_Moda'] text-4xl font-medium leading-[0.95] tracking-[-0.035em] sm:text-5xl lg:text-6xl">
                     {item.title}

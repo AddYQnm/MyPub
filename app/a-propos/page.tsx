@@ -3,16 +3,17 @@ import Link from "next/link";
 
 const experiences = [
   {
-
+     number: "",
     title: "Se retrouver",
     text: "Un verre après le travail, une soirée entre amis ou simplement l'envie de profiter du moment. MY PUB est avant tout un lieu où l'on vient se retrouver.",
   },
   {
-
+    number: "",
     title: "Partager",
     text: "Des cocktails, des spiritueux, des planches à partager et une atmosphère pensée pour rester autour de la table un peu plus longtemps.",
   },
   {
+    number: "",
 
     title: "Faire durer la soirée",
     text: "Un match, une partie de billard, une soirée à thème ou simplement l'ambiance du lieu. Ici, la soirée ne se résume jamais à un simple verre.",
@@ -21,11 +22,12 @@ const experiences = [
 
 const experiencesMyPub = [
   {
+    number: "",
     title: "Cocktails",
     text: "Des classiques aux créations maison, une carte pensée pour les curieux comme pour les habitués.",
   },
   {
-
+    number: "",
     title: "Rhums & whiskys",
     text: "Une sélection de plus de 40 références pour découvrir, déguster ou simplement trouver son verre.",
   },
