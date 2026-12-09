@@ -2,24 +2,24 @@ import Link from "next/link";
 import GroupReservationForm from "./GroupReservationForm";
 
 export const metadata = {
-  title: "Groupes & événements · MY PUB",
+  title: "Groupes & événements",
   description:
     "Anniversaire, événement d'entreprise ou soirée de groupe à Rouen : partagez-nous votre projet, l'équipe MY PUB revient vers vous.",
 };
 
 const EVENTS = [
   {
-    n: "01",
+    n: "",
     title: "Anniversaire",
     text: "Réunissez vos proches et profitez d'un cadre pensé pour partager un vrai moment.",
   },
   {
-    n: "02",
+    n: "",
     title: "Entreprise",
     text: "Afterwork, soirée d'équipe ou événement professionnel : construisez votre soirée avec MY PUB.",
   },
   {
-    n: "03",
+    n: "",
     title: "Autre événement",
     text: "Vous avez une autre idée ? Décrivez-nous votre projet et nous étudierons votre demande.",
   },
@@ -56,10 +56,6 @@ export default function GroupReservationPage() {
             Retour aux réservations
           </Link>
 
-          <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-[#c9a56b]">
-            MY PUB · GROUPES &amp; ÉVÉNEMENTS
-          </p>
-
           <h1 className="mt-6 max-w-5xl font-['Bodoni_Moda'] text-[clamp(3rem,9vw,7.5rem)] font-medium leading-[0.85] tracking-[-0.05em]">
             Votre événement.
             <br />
@@ -67,8 +63,7 @@ export default function GroupReservationPage() {
           </h1>
 
           <div className="mt-10 flex max-w-2xl items-start gap-5">
-            <span className="mt-3 h-px w-12 shrink-0 bg-[#c17a3d]" />
-
+           
             <p className="text-sm leading-7 text-[#f0e8da]/75 sm:text-base">
               Anniversaire, événement d&apos;entreprise ou soirée de groupe :
               partagez-nous votre projet et notre équipe reviendra vers vous.
@@ -143,7 +138,7 @@ export default function GroupReservationPage() {
       <section className="border-t border-[#f0e8da]/10 px-5 py-8 sm:px-8 lg:px-12">
         <div className="mx-auto flex max-w-[1500px] flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <span className="text-[11px] uppercase tracking-[0.25em] text-[#f0e8da]/50">
-            MY PUB · ROUEN · FRANCE
+           
           </span>
 
           <Link

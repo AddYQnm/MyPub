@@ -38,9 +38,7 @@ export default function TableReservationPage() {
             Retour aux réservations
           </Link>
 
-          <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-[#c9a56b]">
-            MY PUB · TABLE
-          </p>
+          
 
           <h1 className="mt-6 max-w-4xl font-['Bodoni_Moda'] text-[clamp(3.25rem,9vw,7.5rem)] font-medium leading-[0.85] tracking-[-0.05em]">
             Réserver
@@ -49,7 +47,7 @@ export default function TableReservationPage() {
           </h1>
 
           <div className="mt-10 flex max-w-xl items-start gap-5">
-            <span className="mt-3 h-px w-12 shrink-0 bg-[#c17a3d]" />
+            
 
             <p className="text-sm leading-7 text-[#f0e8da]/75 sm:text-base">
               Indiquez-nous les détails de votre soirée. Votre demande sera
@@ -102,7 +100,7 @@ export default function TableReservationPage() {
       <section className="border-t border-[#f0e8da]/10 px-5 py-8 sm:px-8 lg:px-12">
         <div className="mx-auto flex max-w-[1500px] flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <span className="text-[11px] uppercase tracking-[0.25em] text-[#f0e8da]/50">
-            MY PUB · ROUEN · FRANCE
+            
           </span>
 
           <Link
